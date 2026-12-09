@@ -30,7 +30,7 @@ Make sure you have the following tools installed:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/MehrbodAzh/Gamino
 ```
 
 Navigate to the project directory:
