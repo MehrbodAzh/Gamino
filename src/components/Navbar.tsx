@@ -55,7 +55,7 @@ function Navbar({ isAuthenticated = false }: NavbarProps) {
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden items-center gap-5 text-sm font-medium lg:flex xl:gap-6">
+        <div className="hidden font-['Vazirmatn'] items-center gap-5 text-sm font-medium lg:flex xl:gap-6">
           {navItems.map(({ title, path, icon: Icon }) => (
             <NavLink
               key={path}
@@ -76,7 +76,7 @@ function Navbar({ isAuthenticated = false }: NavbarProps) {
         </div>
 
         {/* Desktop Search */}
-        <div className="relative hidden xl:block">
+        <div className="relative font-['Vazirmatn'] hidden xl:block">
           <Search
             size={18}
             className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400"
@@ -91,7 +91,7 @@ function Navbar({ isAuthenticated = false }: NavbarProps) {
         </div>
 
         {/* Desktop Authentication */}
-        <div className="hidden lg:block">
+        <div className="hidden  lg:block">
           {isAuthenticated ? (
             <Link
               to="/profile"
@@ -103,7 +103,7 @@ function Navbar({ isAuthenticated = false }: NavbarProps) {
           ) : (
             <Link
               to="/login"
-              className="flex items-center gap-2 rounded-lg bg-[#67008a] px-5 py-2 font-bold transition hover:bg-[#8f0dba]"
+              className="flex items-center font-['Vazirmatn'] gap-2 rounded-lg bg-[#67008a] px-5 py-2 font-bold transition hover:bg-[#8f0dba]"
             >
               <LogIn size={18} />
               ورود

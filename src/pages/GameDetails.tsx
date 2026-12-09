@@ -29,7 +29,7 @@ function GameDetails() {
         {/* اطلاعات بازی */}
         <div className="min-w-0 text-right">
 
-          <p className="mb-3 text-sm text-[#1196ad] sm:mb-4 sm:text-base">
+          <p className="mb-3  text-sm text-[#1196ad] sm:mb-4 sm:text-base">
             {game.genre}
           </p>
 
@@ -42,13 +42,13 @@ function GameDetails() {
               <span className="rounded-lg bg-[#1196ad]/15 px-4 py-2 font-bold text-[#1196ad]">
                 {game.metacritic}
               </span>
-              <span className="text-sm text-gray-400">
+              <span className="text-sm  font-['Vazirmatn'] text-gray-400">
                 امتیاز Metacritic
               </span>
             </div>
           )}
 
-          <p className="mt-6 text-sm leading-8 text-gray-400 sm:mt-8 sm:text-base">
+          <p className="mt-6 text-sm font-['Vazirmatn'] leading-8 text-gray-400 sm:mt-8 sm:text-base">
             {game.description}
           </p>
 
@@ -57,20 +57,20 @@ function GameDetails() {
               href={game.trailerUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#1196ad] transition hover:text-[#8f0dba] sm:text-base"
+              className="mt-6 inline-flex font-['Vazirmatn'] items-center gap-2 text-sm font-semibold text-[#1196ad] transition hover:text-[#8f0dba] sm:text-base"
             >
               مشاهده تریلر بازی
               <span>↗</span>
             </a>
           )}
 
-          <p className="mt-4 text-right text-xs leading-7 text-red-500">
+          <p className="mt-4 text-right text-xs font-['Vazirmatn'] leading-7 text-red-500">
             با توجه به محدودیت‌های قانونی و شرایط دسترسی در کشور، ممکن است لینک ویدئوی معرفی برخی از بازی‌ها به‌جای آپارات، از سایر پلتفرم‌ها ارائه شده باشد. از همراهی و درک شما سپاسگزاریم.
           </p>
 
           {/* انتخاب ظرفیت */}
           <div className="mt-8 sm:mt-10">
-            <h2 className="mb-4 text-xl font-bold sm:mb-5 sm:text-2xl">
+            <h2 className="mb-4  font-['Vazirmatn'] text-xl font-bold sm:mb-5 sm:text-2xl">
               انتخاب ظرفیت
             </h2>
 
@@ -82,12 +82,12 @@ function GameDetails() {
                 >
                   <Link
                     to="/guide"
-                    className="text-sm font-semibold transition hover:text-[#1196ad] sm:text-base"
+                    className="text-sm font-['Vazirmatn'] font-semibold transition hover:text-[#1196ad] sm:text-base"
                   >
                     {capacity.name}
                   </Link>
 
-                  <span className="shrink-0 text-sm text-[#1196ad] sm:text-base">
+                  <span className="shrink-0  font-['Vazirmatn'] text-sm text-[#1196ad] sm:text-base">
                     {capacity.price !== null
                       ? `${capacity.price.toLocaleString('fa-IR')} تومان`
                       : '—'}
@@ -102,13 +102,13 @@ function GameDetails() {
             href="https://t.me/Gaminochanel"
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-6 flex w-full items-center justify-center rounded-xl bg-[#8f0dba] px-4 py-4 text-center text-sm font-bold text-white transition hover:bg-[#67008a] sm:mt-8 sm:text-base"
+            className="mt-6 flex w-full font-['Vazirmatn']  items-center justify-center rounded-xl bg-[#8f0dba] px-4 py-4 text-center text-sm font-bold text-white transition hover:bg-[#67008a] sm:mt-8 sm:text-base"
           >
             ارتباط با ادمین گیمینو در تلگرام
           </a>
 
           {/* نظرات کاربران */}
-          <div className="relative mt-12 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#17121f] to-[#0d1720] p-5 text-right sm:mt-16 sm:p-8">
+          <div className="relative font-['Vazirmatn'] mt-12 overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#17121f] to-[#0d1720] p-5 text-right sm:mt-16 sm:p-8">
 
             <div className="pointer-events-none absolute -left-16 -top-16 h-48 w-48 rounded-full bg-[#8f0dba]/15 blur-3xl" />
 

@@ -19,19 +19,19 @@ function FeaturedGames() {
         <div className="mb-10 flex flex-col gap-5 sm:mb-12 sm:flex-row sm:items-end sm:justify-between">
 
           <div className="text-right">
-            <h2 className="text-2xl font-black sm:text-3xl lg:text-4xl">
+            <h2 className="text-2xl  font-['Vazirmatn'] font-black sm:text-3xl lg:text-4xl">
               بازی‌های
               <span className="text-[#8f0dba]"> منتخب </span>
             </h2>
 
-            <p className="mt-3 max-w-xl text-sm leading-7 text-gray-400 sm:mt-4 sm:text-base">
+            <p className="mt-3  font-['Vazirmatn'] max-w-xl text-sm leading-7 text-gray-400 sm:mt-4 sm:text-base">
               Lorem ipsum dolor sit amet, consectetur adipisicing elit.
             </p>
           </div>
 
           <Link
             to="/games"
-            className="group inline-flex items-center justify-center gap-2 self-start rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-medium text-gray-300 transition hover:border-[#1196ad]/40 hover:text-[#1196ad] sm:self-auto"
+            className="group inline-flex  font-['Vazirmatn'] items-center justify-center gap-2 self-start rounded-xl border border-white/10 bg-white/[0.03] px-5 py-3 text-sm font-medium text-gray-300 transition hover:border-[#1196ad]/40 hover:text-[#1196ad] sm:self-auto"
           >
             مشاهده همه بازی‌ها
             <ArrowLeft size={17} className="transition group-hover:-translate-x-1" />

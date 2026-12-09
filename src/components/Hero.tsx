@@ -65,8 +65,8 @@ function Hero() {
           <div className="absolute bottom-[15%] left-[12%] h-2 w-2 rounded-full bg-[#8f0dba] shadow-[0_0_25px_10px_rgba(143,13,186,0.25)]" />
 
           {/* Glass Label */}
-          <div className="absolute bottom-0 left-1/2 z-30 -translate-x-1/2 whitespace-nowrap rounded-2xl border border-white/10 bg-[#15151e]/70 px-4 py-3 backdrop-blur-xl sm:px-5">
-            <p className="text-[10px] tracking-[0.2em] text-gray-400 sm:text-xs sm:tracking-[0.25em]">
+          <div className="absolute bottom-0  left-1/2 z-30 -translate-x-1/2 whitespace-nowrap rounded-2xl border border-white/10 bg-[#15151e]/70 px-4 py-3 backdrop-blur-xl sm:px-5">
+            <p className="text-[10px] tracking-[0.2em] font-['Vazirmatn']  text-gray-400 sm:text-xs sm:tracking-[0.25em]">
               دنیای گیم <span className="text-[#1196ad]">/</span> بدون محدودیت
             </p>
           </div>
@@ -75,12 +75,12 @@ function Hero() {
         {/* Text Content */}
         <div className="relative z-10 w-full max-w-xl text-center md:w-1/2 md:text-right">
 
-          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#1196ad]/20 bg-[#1196ad]/5 px-4 py-2 text-sm text-[#1196ad] backdrop-blur-xl sm:mb-8">
+          <div className="mb-6 inline-flex  font-['Vazirmatn'] items-center gap-2 rounded-full border border-[#1196ad]/20 bg-[#1196ad]/5 px-4 py-2 text-sm text-[#1196ad] backdrop-blur-xl sm:mb-8">
             <Sparkles size={16} />
             گیمینو | GAMINO
           </div>
 
-          <h1 className="text-3xl font-black leading-[1.6] sm:text-5xl sm:leading-[1.5] lg:text-7xl">
+          <h1 className="text-3xl font-['Vazirmatn']  font-black leading-[1.6] sm:text-5xl sm:leading-[1.5] lg:text-7xl">
             کامل ترین گیم شاپ
             <br />
             <span className="bg-gradient-to-l from-[#1196ad] via-[#8f0dba] to-[#b44be0] bg-clip-text text-transparent">
@@ -88,17 +88,17 @@ function Hero() {
             </span>
           </h1>
 
-          <p className="mx-auto mt-6 max-w-lg text-sm leading-8 text-gray-400 sm:mt-8 sm:text-base md:mx-0 md:text-lg">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Fugit minima eaque quae obcaecati ab ad perspiciatis cupiditate hic numquam tempora.
+          <p className="mx-auto font-['Vazirmatn'] mt-6 max-w-lg text-sm leading-8 text-gray-400 sm:mt-8 sm:text-base md:mx-0 md:text-lg">
+            مرجع معرفی و انتخاب بازی‌های پلی‌استیشن.
+بازی‌های موردعلاقه‌تان را بررسی کنید و پیش از خرید، اطلاعات موردنیاز را در اختیار داشته باشید.
           </p>
 
           {/* Buttons */}
-          <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center sm:gap-4 md:justify-start">
+          <div className="mt-8 flex  font-['Vazirmatn'] flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center sm:gap-4 md:justify-start">
 
             <Link
               to="/games"
-              className="group inline-flex items-center justify-center gap-3 rounded-xl bg-gradient-to-l from-[#67008a] to-[#8f0dba] px-6 py-4 text-sm font-bold shadow-[0_10px_40px_rgba(143,13,186,0.20)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_40px_rgba(143,13,186,0.40)] sm:px-7 sm:text-base"
+              className="group inline-flex  font-['Vazirmatn'] items-center justify-center gap-3 rounded-xl bg-gradient-to-l from-[#67008a] to-[#8f0dba] px-6 py-4 text-sm font-bold shadow-[0_10px_40px_rgba(143,13,186,0.20)] transition duration-300 hover:-translate-y-1 hover:shadow-[0_10px_40px_rgba(143,13,186,0.40)] sm:px-7 sm:text-base"
             >
               مشاهده بازی‌ها
               <ArrowLeft size={19} className="transition group-hover:-translate-x-1" />
@@ -106,7 +106,7 @@ function Hero() {
 
             <Link
               to="/about"
-              className="inline-flex items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] px-6 py-4 text-sm font-semibold text-gray-300 backdrop-blur-md transition duration-300 hover:border-[#1196ad]/50 hover:bg-[#1196ad]/5 hover:text-[#1196ad] sm:px-7 sm:text-base"
+              className="inline-flex font-['Vazirmatn'] items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] px-6 py-4 text-sm font-semibold text-gray-300 backdrop-blur-md transition duration-300 hover:border-[#1196ad]/50 hover:bg-[#1196ad]/5 hover:text-[#1196ad] sm:px-7 sm:text-base"
             >
               درباره گیمینو
             </Link>
