@@ -1,75 +1,170 @@
-# React + TypeScript + Vite
+# Gamino
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Gamino** is a modern web platform for showcasing and selling PlayStation 5 games. It aims to provide users with a clean, intuitive, and user-friendly experience where they can explore games, view detailed information, check available editions and prices, and contact the seller to make a purchase.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The project is built using the following technologies:
 
-## React Compiler
+- **React** – Component-based user interface development
+- **TypeScript** – Type-safe JavaScript development
+- **Vite** – Fast development environment and build tool
+- **Tailwind CSS v4** – Utility-first CSS framework for styling
+- **React Router DOM** – Client-side routing and navigation
+- **Lucide React** – Icon library for UI components
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Getting Started
 
-## Expanding the ESLint configuration
+Follow these instructions to run Gamino locally on your machine.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Prerequisites
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Make sure you have the following tools installed:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- Git (optional, for version control)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+### Installation
 
+Clone the repository:
+
+```bash
+git clone <repository-url>
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate to the project directory:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd gamino
 ```
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+### Run Development Server
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal. By default, Vite usually runs at:
+
+```text
+http://localhost:5173
+```
+
+### Build for Production
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+The main project structure is organized as follows:
+
+```text
+gamino/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Hero.tsx
+│   │   ├── FeaturedGames.tsx
+│   │   └── Footer.tsx
+│   │
+│   ├── data/
+│   │   └── games.ts
+│   │
+│   ├── pages/
+│   │   ├── Home.tsx
+│   │   ├── Games.tsx
+│   │   ├── GameDetails.tsx
+│   │   ├── BuyingGuide.tsx
+│   │   ├── About.tsx
+│   │   ├── Reviews.tsx
+│   │   ├── Login.tsx
+│   │   ├── SignUp.tsx
+│   │   └── Profile.tsx
+│   │
+│   ├── App.tsx
+│   └── main.tsx
+│
+├── package.json
+└── README.md
+```
+
+## Features
+
+- Modern dark-themed user interface
+- Persian language support and Right-to-Left (RTL) layout
+- Homepage with an introductory hero section
+- Featured games section
+- Game catalog with individual game pages
+- Detailed game information, including genre and description
+- Metacritic scores for supported games
+- Available editions and pricing information
+- Buying guide
+- About Us and User Reviews pages
+- Login, Sign Up, and Profile pages
+- Responsive design for desktop, tablet, and mobile devices
+- Client-side navigation using React Router
+
+## Design
+
+Gamino uses a dark visual theme combined with purple and cyan accents to create a modern gaming-oriented appearance.
+
+| Color | Hex Code |
+|---|---|
+| Primary Purple | `#8f0dba` |
+| Deep Purple | `#67008a` |
+| Cyan | `#1196ad` |
+| Deep Teal | `#076070` |
+| Background | `#09090f` |
+
+## Status
+
+**Gamino is currently under active development.**
+
+The current version focuses primarily on the frontend structure, visual design, and core user interface.
+
+### Implemented
+
+- Initial project setup with React, TypeScript, and Vite
+- Main website pages and component structure
+- Client-side routing
+- Local game data management
+- Homepage and featured games section
+- Individual game detail pages
+- Game information, editions, and pricing display
+- Core UI components
+
+### Planned
+
+- Complete responsive optimization for mobile and tablet devices
+- Further UI and UX improvements
+- Backend integration and database setup
+- Functional user authentication and registration
+- User profile management
+- User review and comment system
+- Shopping and payment functionality
+- Dynamic game, edition, and price management
+
+## License
+
+This project is currently developed for the Gamino website.  
+License details have not been defined yet.
