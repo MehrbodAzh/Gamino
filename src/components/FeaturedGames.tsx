@@ -1,33 +1,14 @@
-import { useEffect,useState } from 'react'
 import { ArrowLeft } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import type { Game } from '../types/game'
+import { useGames } from '../hooks/useGames'
 import Spinner from './Spinner'
 
 function FeaturedGames() {
- const [games, setGames] = useState<Game[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
+ const { games, loading, error } = useGames()
 
-  useEffect(() => {
-    fetch('/games.json')
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`)
-        return response.json()
-      })
-      .then((data: Game[]) => setGames(data))
-      .catch((err) => setError(err.message))
-      .finally(() => setLoading(false))
-  }, [])
-
-    if (loading) {
-    return (
-      <div className="min-h-screen bg-[#09090f] p-8 text-white">
-        <Spinner/>
-      </div>
-    )
-  }
+  if (loading) return <Spinner />
   if (error) return <p className="text-red-500">خطا: {error}</p>
+
 
   return (
     <section
