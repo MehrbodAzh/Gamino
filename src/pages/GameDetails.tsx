@@ -1,10 +1,21 @@
-
 import { useParams, Navigate, Link } from 'react-router-dom'
-import { games } from '../data/games'
 import { LockKeyhole } from 'lucide-react'
+import { useGames } from '../hooks/useGames'
+import Spinner from '../components/Spinner'
 
 function GameDetails() {
   const { slug } = useParams()
+  const { games, loading, error } = useGames()
+
+  if (loading) return <Spinner />
+
+  if (error) {
+    return (
+      <main className="min-h-screen bg-[#09090f] px-4 py-20 text-center text-red-500">
+        خطا: {error}
+      </main>
+    )
+  }
 
   const game = games.find((item) => item.slug === slug)
 
