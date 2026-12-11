@@ -78,34 +78,40 @@ npm run preview
 The main project structure is organized as follows:
 
 ```text
-gamino/
-├── public/
-├── src/
-│   ├── components/
-│   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
-│   │   ├── FeaturedGames.tsx
-│   │   └── Footer.tsx
-│   │
-│   ├── data/
-│   │   └── games.ts
-│   │
-│   ├── pages/
-│   │   ├── Home.tsx
-│   │   ├── Games.tsx
-│   │   ├── GameDetails.tsx
-│   │   ├── BuyingGuide.tsx
-│   │   ├── About.tsx
-│   │   ├── Reviews.tsx
-│   │   ├── Login.tsx
-│   │   ├── SignUp.tsx
-│   │   └── Profile.tsx
-│   │
-│   ├── App.tsx
-│   └── main.tsx
-│
-├── package.json
-└── README.md
+Gamino/
++---public/
+|   +---images/
+|   |   \---games/
+|   |       +---FC27.jpg
+|   |       +---GtaVI.jpg
+|   |       \---TheLastOfUsPartI.jpg
+|   +---favicon.jpg
+|   \---games.json
++---src/
+|   +---components/
+|   |   +---FeaturedGames.tsx
+|   |   +---Hero.tsx
+|   |   +---Navbar.tsx
+|   |   \---Spinner.tsx
+|   +---hooks/
+|   |   \---useGames.ts
+|   +---pages/
+|   |   +---About.tsx
+|   |   +---BuyingGuide.tsx
+|   |   +---GameDetails.tsx
+|   |   +---Games.tsx
+|   |   +---Home.tsx
+|   |   +---Login.tsx
+|   |   \---Reviews.tsx
+|   +---types/
+|   |   \---game.ts
+|   +---App.css
+|   +---App.tsx
+|   +---index.css
+|   \---main.tsx
++---index.html
++---package.json
+\---README.md
 ```
 
 ## Features
