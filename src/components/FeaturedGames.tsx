@@ -31,7 +31,7 @@ function FeaturedGames() {
             </h2>
 
             <p className="mt-3  font-['Vazirmatn'] max-w-xl text-sm leading-7 text-gray-400 sm:mt-4 sm:text-base">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              پیشنهاد ویژه ما برای شما، بازی‌هایی که محبوبیت بسیاری در میان مخاطبان دارند.
             </p>
           </div>
 
