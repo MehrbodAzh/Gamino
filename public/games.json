@@ -46,5 +46,87 @@
       { "id": 2, "name": "ظرفیت دوم", "price": null },
       { "id": 3, "name": "ظرفیت سوم", "price": 1700000 }
     ]
+  },
+
+
+  {
+    "id": 4,
+    "slug": "astro-bot",
+    "name": "Astro Bot",
+    "genre": "Platformer / Action / Adventure",
+    "image": "/images/games/AstroBot.jpg",
+    "featured": true,
+    "description": "Astro Bot یک ماجراجویی رنگارنگ و سرگرم‌کننده است که در آن کنترل ربات کوچکی به نام Astro را بر عهده می‌گیرید. پس از حمله دشمنان به سفینه اصلی، خدمه آن در نقاط مختلف کهکشان پراکنده می‌شوند و Astro باید با عبور از مراحل متنوع، دوستانش را نجات دهد. بازی با طراحی خلاقانه مراحل، قابلیت‌های متنوع و استفاده جذاب از کنترلر DualSense تجربه‌ای فوق‌العاده ارائه می‌دهد.",
+    "metacritic": 94,
+    "trailerUrl": "https://www.aparat.com/v/jfm5j8o",
+    "capacities": [
+      { "id": 1, "name": "ظرفیت اول", "price": 1299000 },
+      { "id": 2, "name": "ظرفیت دوم", "price": 2800000 },
+      { "id": 3, "name": "ظرفیت سوم", "price": 1920000 }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "marvels-spider-man-2",
+    "name": "Marvel's Spider-Man 2",
+    "genre": "Action / Adventure / Open World",
+    "image": "/images/games/SpiderMan2.jpg",
+    "featured": true,
+    "description": "در Marvel's Spider-Man 2 دوباره وارد دنیای مرد عنکبوتی می‌شوید و این بار کنترل پیتر پارکر و مایلز مورالز را در اختیار دارید. شهر نیویورک با جزئیات بیشتری طراحی شده و بازیکنان می‌توانند آزادانه در محیط شهر حرکت کنند، با دشمنان مختلف مبارزه کنند و از قدرت‌های جدید خود استفاده کنند. داستان بازی با حضور شخصیت‌های مهمی مانند ونوم، ماجرایی هیجان‌انگیز و سینمایی را رقم می‌زند.",
+    "metacritic": 90,
+    "trailerUrl": "https://www.aparat.com/v/uur6h11",
+    "capacities": [
+      { "id": 1, "name": "ظرفیت اول", "price": 1299000 },
+      { "id": 2, "name": "ظرفیت دوم", "price": 1920000 },
+      { "id": 3, "name": "ظرفیت سوم", "price": null}
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "ghost-of-tsushima-directors-cut",
+    "name": "Ghost of Tsushima Director's Cut",
+    "genre": "Action / Adventure / Open World",
+    "image": "/images/games/GhostOfTsushima.jpg",
+    "featured": true,
+    "description": "Ghost of Tsushima Director's Cut داستان جین ساکای، سامورایی‌ای را روایت می‌کند که در جریان حمله مغول‌ها به جزیره تسوشیما برای محافظت از سرزمین و مردمش مبارزه می‌کند. بازیکنان در دنیایی وسیع و چشم‌نواز به گشت‌وگذار می‌پردازند، مهارت‌های مبارزه خود را توسعه می‌دهند و با انتخاب میان سنت‌های سامورایی و روش‌های مخفیانه، مسیر خود را پیش می‌برند. این نسخه شامل بسته داستانی Iki Island و حالت چندنفره Legends نیز می‌شود.",
+    "metacritic": 87,
+    "trailerUrl": "https://www.aparat.com/v/jbn5z0h",
+    "capacities": [
+      { "id": 1, "name": "ظرفیت اول", "price":1920000 },
+      { "id": 2, "name": "ظرفیت دوم", "price": 3800000 },
+      { "id": 3, "name": "ظرفیت سوم", "price":1829000 }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "god-of-war-ragnarok",
+    "name": "God of War Ragnarök",
+    "genre": "Action / Adventure / Hack and Slash",
+    "image": "/images/games/GodOfWarRagnarok.jpg",
+    "featured": true,
+    "description": "God of War Ragnarök ادامه ماجراجویی کریتوس و آترئوس در دنیای اساطیر نورس است. با نزدیک شدن راگناروک، آن‌ها باید در سرزمین‌های مختلف سفر کنند و با خدایان و موجودات افسانه‌ای روبه‌رو شوند. بازی ترکیبی از مبارزات هیجان‌انگیز، داستانی عمیق، محیط‌های چشم‌نواز و معماهای متنوع را ارائه می‌دهد و رابطه پدر و پسری شخصیت‌های اصلی یکی از مهم‌ترین بخش‌های داستان آن است.",
+    "metacritic": 94,
+    "trailerUrl": "https://www.aparat.com/v/i84p27k",
+    "capacities": [
+      { "id": 1, "name": "ظرفیت اول", "price": 17900000 },
+      { "id": 2, "name": "ظرفیت دوم", "price": 3900000 },
+      { "id": 3, "name": "ظرفیت سوم", "price": 1829000 }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "elden-ring",
+    "name": "Elden Ring",
+    "genre": "Action RPG / Open World / Soulslike",
+    "image": "/images/games/EldenRing.jpg",
+    "featured": true,
+    "description": "Elden Ring یک نقش‌آفرینی اکشن در دنیایی وسیع و اسرارآمیز است که توسط FromSoftware ساخته شده و داستان جهان آن با همکاری جورج آر. آر. مارتین شکل گرفته است. بازیکنان در نقش یک Tarnished وارد سرزمین Lands Between می‌شوند و برای کشف اسرار جهان و رسیدن به عنوان Elden Lord ماجراجویی می‌کنند. آزادی عمل بالا، سیستم مبارزات چالش‌برانگیز، طراحی دشمنان و امکان ساخت شخصیت با سبک‌های مختلف، این بازی را به یکی از برجسته‌ترین آثار سبک Soulslike تبدیل کرده است.",
+    "metacritic": 96,
+    "trailerUrl": "https://www.aparat.com/v/APvBt",
+    "capacities": [
+      { "id": 1, "name": "ظرفیت اول", "price": null },
+      { "id": 2, "name": "ظرفیت دوم", "price": 39000000 },
+      { "id": 3, "name": "ظرفیت سوم", "price": 13000000 }
+    ]
   }
 ]
