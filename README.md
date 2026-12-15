@@ -84,14 +84,21 @@ Gamino/
 |   |   \---games/
 |   |       +---FC27.jpg
 |   |       +---GtaVI.jpg
-|   |       \---TheLastOfUsPartI.jpg
+|   |       +---TheLastOfUsPartI.jpg
+|   |       +---Astrobot.jpg
+|   |       +---EldenRing.jpg
+|   |       +---GhostOfTsushima.jpg
+|   |       +---GodOfWarRagnarok.jpg
+|   |       \---SpiderMan2.jpg
 |   +---favicon.jpg
 |   \---games.json
 +---src/
 |   +---components/
 |   |   +---FeaturedGames.tsx
+|   |   +---Footer.tsx
 |   |   +---Hero.tsx
 |   |   +---Navbar.tsx
+|   |   +---ScrollToTop.tsx
 |   |   \---Spinner.tsx
 |   +---hooks/
 |   |   \---useGames.ts
