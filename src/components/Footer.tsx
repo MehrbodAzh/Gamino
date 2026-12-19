@@ -8,6 +8,7 @@ const footerLinks = [
   { to: '/reviews', label: 'نظرات کاربران' },
   { to: '/about', label: 'درباره ما' },
 ]
+
 const socialLinks = [
   { href: 'https://github.com/MehrbodAzh/Gamino', label: 'GitHub' },
   { href: 'https://t.me/Gaminochanel', label: 'Telegram' },
@@ -24,31 +25,36 @@ function Footer() {
           <h3 className="bg-linear-to-r from-[#8f0dba] to-[#1196ad] bg-clip-text text-2xl font-bold text-transparent">
             Gamino
           </h3>
+
           <p className="mt-3 max-w-md leading-7">
             بازی‌های PS5 رو ببین، نسخه‌ها و قیمت‌ها رو مقایسه کن و برای خرید
             با ما در ارتباط باش.
           </p>
-            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
+
+          <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
             {socialLinks.map((link) => (
-                <a
+              <a
                 key={link.href}
                 href={link.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm transition-colors hover:text-[#1196ad]"
-                >
+              >
                 {link.label}
                 <ExternalLink size={14} aria-hidden="true" />
-                </a>
+              </a>
             ))}
-            </div>
+          </div>
         </div>
 
         <nav
           aria-label="پیوندهای فوتر"
           className="flex flex-col items-start gap-2.5"
         >
-          <h4 className="mb-1 text-sm font-semibold text-white">دسترسی سریع</h4>
+          <h4 className="mb-1 text-sm font-semibold text-white">
+            دسترسی سریع
+          </h4>
+
           {footerLinks.map((link) => (
             <Link
               key={link.to}
@@ -63,6 +69,7 @@ function Footer() {
 
       <div className="mx-auto mt-10 flex max-w-6xl flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-5 text-sm">
         <p>© {new Date().getFullYear()} Gamino. تمامی حقوق محفوظ است.</p>
+
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
@@ -71,6 +78,13 @@ function Footer() {
           <ArrowUp size={14} aria-hidden="true" />
           بازگشت به بالا
         </button>
+      </div>
+
+      {/* Developer credit */}
+      <div className="mx-auto mt-5 max-w-6xl text-center">
+        <span className="text-[9px] tracking-wide text-gray-700">
+          Crafted by Mehrbod Azhirdost
+        </span>
       </div>
     </footer>
   )
