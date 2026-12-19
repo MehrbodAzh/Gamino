@@ -44,7 +44,7 @@ function Navbar({ isAuthenticated = false }: NavbarProps) {
           onClick={() => setMenuOpen(false)}
         >
           <img
-            src="/favicon.jpg"
+            src="/favicon.png"
             alt="Gamino"
             className="h-9 w-9 object-contain sm:h-10 sm:w-10"
           />
